@@ -63,3 +63,4 @@ test()
 end
 
 include("teos10.jl")
+include("fixed_composition.jl")
