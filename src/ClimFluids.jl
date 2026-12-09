@@ -1,7 +1,7 @@
 module ClimFluids
 using MuladdMacro
 
-export AbstractFluid, IdealPerfectGas, CpVarPerfectGas, NonlinearBinaryFluid, TEOS10Seawater
+export AbstractFluid, IdealPerfectGas, CpVarPerfectGas, NonlinearBinaryFluid, TEOS10Seawater, FixedComposition
 export temperature,
     specific_entropy, specific_volume, specific_enthalpy, specific_internal_energy
 export potential_temperature, conservative_variable, exner_functions
@@ -184,6 +184,7 @@ include("julia/teos10/gibbs.jl")
 include("julia/teos10/conversions.jl")
 include("julia/teos10/polynomials.jl")
 include("julia/teos10/fluid.jl")
+include("julia/fixed_composition.jl")
 
 @inline pow_fast(x, y) = @fastmath exp(y * log(x))
 
